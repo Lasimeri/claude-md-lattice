@@ -1,0 +1,8 @@
+[Unit]
+Description=Regenerate polymorphic CLAUDE.md and stamp live date/time
+
+[Service]
+Type=oneshot
+ExecStart=%h/bin/claude-md-timestamp
+Nice=19
+IOSchedulingClass=idle

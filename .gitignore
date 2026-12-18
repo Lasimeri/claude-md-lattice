@@ -1,0 +1,14 @@
+# Private user specs & cryptographic host keys (NEVER commit)
+*.key
+*.lat
+!examples/sample.lat
+
+# Compiled binaries & scratch outputs
+/claude-md-lattice
+/claude-md-timestamp
+/test_lattice
+/audit_public_repo
+build/
+*.o
+*.tmp
+*.bak*

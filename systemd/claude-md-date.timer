@@ -1,0 +1,10 @@
+[Unit]
+Description=Update CLAUDE.md every 60 seconds
+
+[Timer]
+OnActiveSec=5
+OnUnitActiveSec=60
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target
